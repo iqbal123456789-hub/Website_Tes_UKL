@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    font-family: trebuchet ms, sans-serif;
+    background-color: rgb(96, 2, 2);
+    text-align: center;
+    font-family: trebuchet ms, sans-serif;
+    font-size: 40px;
+    color: rgb(245, 242, 242);
+}
+body {
+    background: rgb(204, 196, 196);
+}
+.mainbox {
+    font-family: Trebuchet MS, sans-serif;
+    display: grid;
+    grid-template-areas: "title";
+    text-align: center;
+    margin-top: 50px;
+}
+.gambar-profil {
+    max-width: 500px;
+    border-radius: 10px;
+    border: 4px solid  rgb(255, 255, 255);
+    background-color: rgb(115, 118, 115);
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 400px;
+    width: 250px;
+    height: auto;
+}
+.hero {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 30px;
+    background-color: rgb(115, 118, 115);
+}
+.wadah-kotak {
+    display: flex;                /* Mengubah tata letak menjadi berjejer */
+    justify-content: center;      /* Menempatkan semua kotak pas di tengah layar */
+    gap: 30px;                    /* Memberi jarak antar kotak sebesar 30px */
+    flex-wrap: wrap;              /* Pengaman: Jika layar sempit (seperti di HP), kotak akan otomatis turun ke bawah */
+    padding: 20px;
+}
+.kotak {
+    background-color: rgb(115, 118, 115);
+    width: 300px;
+    padding: 25px;
+    border-radius: 75px;
+    box-shadow: 0 8px 20px rgba(26, 25, 25, 0.608);
+    text-align: center;
+    transition: transform 0.3s;
+}
+.kotak:hover {
+    transform: translateY(-10px);
+}
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(96, 2, 2);
+    text-align: center;
+    padding: 35px 30px;
+    font-family: Trebuchet MS, sans-serif;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+
+@media screen and (max-width: 768px) {
+    .boxheader {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 35px; 
+        padding: 20px;
+        border-radius: 40px; /* Opsional: kecilkan lengkungan agar proporsional */
+    }
+}
+@media screen and (max-width: 600px) {
+    .boxheader { width: 95%; font-size: 35px; }
+}
