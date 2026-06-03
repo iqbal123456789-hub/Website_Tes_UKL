@@ -11,6 +11,21 @@ header {
     font-size: 40px;
     color: rgb(245, 242, 242);
 }
+.nav-links-horizontal {
+    background-color: rgb(115, 118, 115); 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+}
+.nav-links-horizontal li {
+    display: inline-block; 
+    margin: 0 15px; 
+}
+.nav-links-horizontal li a {
+    color: rgb(8, 8, 8); 
+    text-decoration: none; 
+    font-size: 30px; 
+    padding: 10px 15px; 
+    display: block;
+}
 body {
     background: rgb(204, 196, 196);
 }
